@@ -1,0 +1,5 @@
+pip install Flask 
+pip install Werkzeug 
+pip install requests 
+pip install obd
+pip install python-dotenv

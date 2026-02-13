@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wrangler Dashboard</title>
+    <link rel="stylesheet" href="/static/dashboard.css">
+</head>
+<body>
+<header>
+    <h1>Wrangler Dashboard</h1>
+</header>
+<section class="container">
+    <h1>Dashboard</h1>
+<div class="grid">
+
+        <div class="card">
+            <h2>Vehicle Details</h2>
+            <table class="info-table">
+                <tr><td><strong>Vehicle Name</strong></td><td>--</td></tr>
+                <tr><td><strong>Model</strong></td><td>--</td></tr>
+                <tr><td><strong>VIN</strong></td><td id="vin">--</td></tr>
+                <tr><td><strong>ECU ID</strong></td><td id="ecu_id">--</td></tr>
+                <tr><td><strong>Calibration ID</strong></td><td id="cal_id">--</td></tr>
+                <tr><td><strong>OBD Protocol</strong></td><td id="obd_protocol">--</td></tr>
+                <tr><td><strong>PID Support</strong></td><td>--</td></tr>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>Engine Performance</h2>
+        <table class="info-table">
+            <tr><td><strong>RPM</strong></td><td id="rpm">--</td></tr>
+            <tr><td><strong>Engine Load</strong></td><td id="engine_load">--</td></tr>
+            <tr><td><strong>Throttle Position</strong></td><td id="throttle">--</td></tr>
+            <tr><td><strong>Coolant Temp</strong></td><td id="coolant_temp">-- °C</td></tr>
+            <tr><td><strong>Intake Temp</strong></td><td id="intake_temp">-- °C</td></tr>
+        </table>
+        </div>
+
+        <div class="card">
+            <h2>Fuel Economy</h2>
+        <table class="info-table">
+            <tr><td><strong>Gas Mileage</strong></td><td id="instant_l100">--</td></tr>
+            <tr><td><strong>O2 Sensor</strong></td><td id="o2_S">--</td></tr>
+            <tr><td><strong>Catalyst Temp</strong></td><td id="cat_temp">-- °C</td></tr>
+            <tr><td><strong>Evap Pressure</strong></td><td id="evap_pressure">--</td></tr>
+        </table>
+        </div>
+
+        <div class="card">
+            <h3>GPS Console</h3>
+            <div id="gps_map">
+                <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+                <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Vehicle Motion Info</h2>
+        <table class="info-table">
+            <tr><td><strong>Speed</strong></td><td id="speed">-- km/h</td></tr>
+            <tr><td><strong>Distance Since Start</strong></td><td id="distance_start">-- km</td></tr>
+            <tr><td><strong>Distance Since MIL</strong></td><td id="distance_mil">-- km</td></tr>
+        </table>
+        </div>
+
+        <div class="card">
+            <h2>Driving Data</h2>
+        <table class="info-table">
+            <tr><td><strong>Run Time</strong></td><td id="run_time">-- min</td></tr>
+            <tr><td><strong>Idle Time</strong></td><td id="idle_time">-- min</td></tr>
+            <tr><td><strong>Trip Distance</strong></td><td id="trip_km">-- km</td></tr>
+        </table>
+        </div>
+
+        <div class="card">
+            <h2>Electrical Info</h2>
+        <table class="info-table">
+            <tr><td><strong>Battery Voltage</strong></td><td id="voltage">-- V</td></tr>
+            <tr><td><strong>Charging Status</strong></td><td id="charging">--</td></tr>
+        </table>
+        </div>
+
+</div>
+</section>
+
+<footer>
+    <p> 2026 Brady Genik's Wrangler Dashboard v1.0</p>
+</footer>
+<script src="/static/dashboard.js"></script>
+</body>
+</html>

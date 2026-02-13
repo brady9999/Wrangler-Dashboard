@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wrangler Login</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #001f0f; /* deep Jeep green/black */
+            font-family: monospace;
+            color: white;
+        }
+
+        .login-container {
+            width: 350px;
+            padding: 40px;
+            background: rgba(0, 0, 0, 0.45);
+            border-radius: 12px;
+            border: 1px solid #00ff66;
+            box-shadow: 0 0 20px #00ff66;
+            text-align: center;
+        }
+
+        .login-container h2 {
+            margin-bottom: 25px;
+            color: #00ff66;
+            font-size: 1.6rem;
+        }
+
+        .login-container input {
+            width: 100%;
+            padding: 14px;
+            margin: 12px 0 20px 0;
+            border-radius: 6px;
+            border: none;
+            font-size: 1rem;
+            box-sizing: border-box;
+            background: #e8e8e8;
+        }
+
+        .login-container input:focus {
+            outline: none;
+            box-shadow: 0 0 8px #00ff66;
+        }
+
+        .login-container button {
+            width: 100%;
+            padding: 14px;
+            background: #00aa44;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .login-container button:hover {
+            background: #00913a;
+        }
+
+        .error {
+            color: #ff4444;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+
+        /* Shake animation for wrong password */
+        @keyframes shake {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            50% { transform: translateX(5px); }
+            75% { transform: translateX(-5px); }
+            100% { transform: translateX(0); }
+        }
+
+        .shake {
+            animation: shake 0.3s ease-in-out;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container {% if error %}shake{% endif %}">
+        <h2>Wrangler Dashboard Login</h2>
+
+        <form method="POST">
+            <input type="password" name="password" placeholder="Enter Password">
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+</body>
+</html>
